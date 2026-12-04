@@ -1,19 +1,81 @@
 <!DOCTYPE html><html>
 <head>
     <title>My Profile</title>
-</head><body><!-- 1. Heading -->
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #f0f4f8;
+            margin: 0;
+            padding: 20px;
+        }    .profile {
+        background-color: white;
+        max-width: 700px;
+        margin: auto;
+        padding: 30px;
+        border-radius: 15px;
+        text-align: center;
+        box-shadow: 0 0 10px lightgray;
+    }
+
+    h1 {
+        color: #1e3a8a;
+    }
+
+    h2 {
+        color: #2563eb;
+        margin-top: 25px;
+    }
+
+    img {
+        width: 150px;
+        height: 150px;
+        border-radius: 50%;
+        object-fit: cover;
+        border: 3px solid #2563eb;
+    }
+
+    ul {
+        display: inline-block;
+        text-align: left;
+    }
+
+    table {
+        width: 100%;
+        border-collapse: collapse;
+        margin-top: 15px;
+    }
+
+    th, td {
+        border: 1px solid #999;
+        padding: 10px;
+    }
+
+    th {
+        background-color: #2563eb;
+        color: white;
+    }
+
+    a {
+        color: #2563eb;
+    }
+</style>
+
+</head><body><div class="profile"><!-- 1. Heading -->
 <h1>My Profile</h1>
 
 <!-- 2. Name -->
 <h2>Malini</h2>
 
 <!-- 3. Profile Picture -->
-<img src="profile.jpg" alt="My Profile Picture" width="150" height="150">
+<img src="profile.jpg.jpeg" alt="My Profile Picture">
 
 <!-- 4. About Me -->
 <h2>About Me</h2>
-<p>Hello! I am Malini. I am a student interested in technology.
-I enjoy learning new things and improving my technical skills.</p>
+<p>
+    Hello! I am Malini. I am a student interested in technology.
+    I enjoy learning new things and improving my technical skills.
+    I am passionate about web development and programming.
+</p>
 
 <!-- 5. Hobbies -->
 <h2>My Hobbies</h2>
@@ -24,7 +86,7 @@ I enjoy learning new things and improving my technical skills.</p>
 </ul>
 
 <!-- 6. Technical Skills -->
-<h2>My Technical Skills</h2>
+<h2>Technical Skills</h2>
 <ul>
     <li>HTML</li>
     <li>CSS</li>
@@ -36,8 +98,9 @@ I enjoy learning new things and improving my technical skills.</p>
 <p>Email: malini821320@gmail.com</p>
 
 <!-- 8. GitHub Profile Link -->
-<p>GitHub Profile:
-    <a href="https://github.com/malini1320">
+<h2>GitHub Profile</h2>
+<p>
+    <a href="https://github.com/malini1320" target="_blank">
         Visit My GitHub Profile
     </a>
 </p>
@@ -45,19 +108,23 @@ I enjoy learning new things and improving my technical skills.</p>
 <!-- Bonus: Education Details Table -->
 <h2>Education Details</h2>
 
-<table border="1">
+<table>
     <tr>
         <th>Qualification</th>
         <th>Institution</th>
         <th>Year</th>
     </tr>
-
     <tr>
-        <td>B.Tech</td>
+        <td>College</td>
         <td>Velammal Engineering College</td>
         <td>2026</td>
     </tr>
+    <tr>
+        <td>School</td>
+        <td>GHSSchool</td>
+        <td>2023</td>
+    </tr>
 </table>
 
-</body>
+</div></body>
 </html>
